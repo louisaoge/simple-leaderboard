@@ -1,0 +1,1402 @@
+[
+    {
+        "name": "Richard Green",
+        "email": "richard.green@example.com",
+        "status": "Review pending",
+        "total_score": 98,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2779,
+        "attempt_percentage": 93,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 9366351,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Andrew Harris",
+        "email": "andrew.harris@example.com",
+        "status": "Review pending",
+        "total_score": 96,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1971,
+        "attempt_percentage": 57,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7382087,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Margaret Green",
+        "email": "margaret.green@example.com",
+        "status": "Review pending",
+        "total_score": 95,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1081,
+        "attempt_percentage": 64,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5592319,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Barbara Lee",
+        "email": "barbara.lee@example.com",
+        "status": "Review pending",
+        "total_score": 94,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1730,
+        "attempt_percentage": 87,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7857580,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Thomas Jackson",
+        "email": "thomas.jackson@example.com",
+        "status": "Review pending",
+        "total_score": 92,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1449,
+        "attempt_percentage": 91,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 9477089,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Jennifer Young",
+        "email": "jennifer.young@example.com",
+        "status": "Review pending",
+        "total_score": 87,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 3182,
+        "attempt_percentage": 96,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 303908,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Deborah Clark",
+        "email": "deborah.clark@example.com",
+        "status": "Review pending",
+        "total_score": 87,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 628,
+        "attempt_percentage": 73,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 6232840,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Emily Wilson",
+        "email": "emily.wilson@example.com",
+        "status": "Review pending",
+        "total_score": 85,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 466,
+        "attempt_percentage": 76,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5223922,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Michael Baker",
+        "email": "michael.baker@example.com",
+        "status": "Review pending",
+        "total_score": 84,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 491,
+        "attempt_percentage": 72,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 8633741,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Sarah Green",
+        "email": "sarah.green@example.com",
+        "status": "Review pending",
+        "total_score": 82,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2187,
+        "attempt_percentage": 78,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1913243,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Richard Adams",
+        "email": "richard.adams@example.com",
+        "status": "Review pending",
+        "total_score": 77,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1868,
+        "attempt_percentage": 77,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 2972011,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Deborah Ramirez",
+        "email": "deborah.ramirez@example.com",
+        "status": "Review pending",
+        "total_score": 71,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1850,
+        "attempt_percentage": 56,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3672534,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Thomas Rodriguez",
+        "email": "thomas.rodriguez@example.com",
+        "status": "Review pending",
+        "total_score": 71,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 502,
+        "attempt_percentage": 60,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 169270,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Kimberly Scott",
+        "email": "kimberly.scott@example.com",
+        "status": "Review pending",
+        "total_score": 69,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 3233,
+        "attempt_percentage": 61,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5048886,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Sandra Nguyen",
+        "email": "sandra.nguyen@example.com",
+        "status": "Review pending",
+        "total_score": 68,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2322,
+        "attempt_percentage": 97,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1598850,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Donald Gonzales",
+        "email": "donald.gonzales@example.com",
+        "status": "Review pending",
+        "total_score": 66,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2125,
+        "attempt_percentage": 56,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1936858,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Donald Rodriguez",
+        "email": "donald.rodriguez@example.com",
+        "status": "Review pending",
+        "total_score": 66,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1204,
+        "attempt_percentage": 77,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5129966,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Donald Scott",
+        "email": "donald.scott@example.com",
+        "status": "Review pending",
+        "total_score": 65,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1510,
+        "attempt_percentage": 83,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 6728009,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Thomas Ramirez",
+        "email": "thomas.ramirez@example.com",
+        "status": "Review pending",
+        "total_score": 61,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1537,
+        "attempt_percentage": 58,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5950299,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Donna Perez",
+        "email": "donna.perez@example.com",
+        "status": "Review pending",
+        "total_score": 56,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 802,
+        "attempt_percentage": 97,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3404783,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "John Walker",
+        "email": "john.walker@example.com",
+        "status": "Review pending",
+        "total_score": 55,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2898,
+        "attempt_percentage": 55,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 472428,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Michael Allen",
+        "email": "michael.allen@example.com",
+        "status": "Review pending",
+        "total_score": 53,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2021,
+        "attempt_percentage": 93,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4731961,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Robert Davis",
+        "email": "robert.davis@example.com",
+        "status": "Review pending",
+        "total_score": 50,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1535,
+        "attempt_percentage": 71,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7213859,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Jessica Garcia",
+        "email": "jessica.garcia@example.com",
+        "status": "Review pending",
+        "total_score": 50,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1472,
+        "attempt_percentage": 65,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7101128,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Amanda Wilson",
+        "email": "amanda.wilson@example.com",
+        "status": "Review pending",
+        "total_score": 46,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2060,
+        "attempt_percentage": 51,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1880708,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Betty Walker",
+        "email": "betty.walker@example.com",
+        "status": "Review pending",
+        "total_score": 44,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2970,
+        "attempt_percentage": 76,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 2818282,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Timothy Moore",
+        "email": "timothy.moore@example.com",
+        "status": "Review pending",
+        "total_score": 44,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2596,
+        "attempt_percentage": 99,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5201089,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Anthony Walker",
+        "email": "anthony.walker@example.com",
+        "status": "Review pending",
+        "total_score": 43,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1417,
+        "attempt_percentage": 65,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3730084,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Joseph Nelson",
+        "email": "joseph.nelson@example.com",
+        "status": "Review pending",
+        "total_score": 43,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1482,
+        "attempt_percentage": 87,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7022857,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Kevin Smith",
+        "email": "kevin.smith@example.com",
+        "status": "Review pending",
+        "total_score": 42,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2278,
+        "attempt_percentage": 72,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3567276,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Melissa Lewis",
+        "email": "melissa.lewis@example.com",
+        "status": "Review pending",
+        "total_score": 42,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 349,
+        "attempt_percentage": 68,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 9860568,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Margaret Campbell",
+        "email": "margaret.campbell@example.com",
+        "status": "Review pending",
+        "total_score": 41,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2883,
+        "attempt_percentage": 91,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 5344676,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Matthew Sanchez",
+        "email": "matthew.sanchez@example.com",
+        "status": "Review pending",
+        "total_score": 41,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2189,
+        "attempt_percentage": 51,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1770185,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Donald White",
+        "email": "donald.white@example.com",
+        "status": "Review pending",
+        "total_score": 37,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2748,
+        "attempt_percentage": 54,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3027190,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Joshua Taylor",
+        "email": "joshua.taylor@example.com",
+        "status": "Review pending",
+        "total_score": 36,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1903,
+        "attempt_percentage": 77,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 1122620,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Michael Davis",
+        "email": "michael.davis@example.com",
+        "status": "Review pending",
+        "total_score": 35,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1832,
+        "attempt_percentage": 60,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 3501934,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Richard Clark",
+        "email": "richard.clark@example.com",
+        "status": "Review pending",
+        "total_score": 34,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1448,
+        "attempt_percentage": 65,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 6383853,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Sarah Sanchez",
+        "email": "sarah.sanchez@example.com",
+        "status": "Review pending",
+        "total_score": 32,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2226,
+        "attempt_percentage": 92,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4853335,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Susan Perez",
+        "email": "susan.perez@example.com",
+        "status": "Review pending",
+        "total_score": 31,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1397,
+        "attempt_percentage": 87,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7916328,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Susan Young",
+        "email": "susan.young@example.com",
+        "status": "Review pending",
+        "total_score": 31,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 942,
+        "attempt_percentage": 88,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 2170482,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Kimberly Clark",
+        "email": "kimberly.clark@example.com",
+        "status": "Review pending",
+        "total_score": 30,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1663,
+        "attempt_percentage": 69,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4059294,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Steven Carter",
+        "email": "steven.carter@example.com",
+        "status": "Review pending",
+        "total_score": 29,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 302,
+        "attempt_percentage": 51,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4291690,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Mary Perez",
+        "email": "mary.perez@example.com",
+        "status": "Review pending",
+        "total_score": 29,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2708,
+        "attempt_percentage": 90,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4181640,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Joshua Walker",
+        "email": "joshua.walker@example.com",
+        "status": "Review pending",
+        "total_score": 26,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 3102,
+        "attempt_percentage": 76,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 4311250,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Michael Garcia",
+        "email": "michael.garcia@example.com",
+        "status": "Review pending",
+        "total_score": 25,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 599,
+        "attempt_percentage": 57,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 934462,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Kimberly Green",
+        "email": "kimberly.green@example.com",
+        "status": "Review pending",
+        "total_score": 25,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2205,
+        "attempt_percentage": 86,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 7524033,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Matthew Roberts",
+        "email": "matthew.roberts@example.com",
+        "status": "Review pending",
+        "total_score": 23,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 2236,
+        "attempt_percentage": 65,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 8539339,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Jennifer Baker",
+        "email": "jennifer.baker@example.com",
+        "status": "Review pending",
+        "total_score": 23,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 3270,
+        "attempt_percentage": 60,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 541594,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Jennifer Green",
+        "email": "jennifer.green@example.com",
+        "status": "Review pending",
+        "total_score": 22,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 334,
+        "attempt_percentage": 77,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 8049677,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    },
+    {
+        "name": "Kevin Torres",
+        "email": "kevin.torres@example.com",
+        "status": "Review pending",
+        "total_score": 20,
+        "finish_time": "May 13, 2026 at 04:15 PM IST (Asia/Kolkata)",
+        "total_duration": 1847,
+        "attempt_percentage": 64,
+        "languages": "Python",
+        "num_tab_switches": "0",
+        "code_quality_score": {
+            "code_quality_score": "Not Available"
+        },
+        "snapshot_count": {
+            "snapshot_url": "/recruiter/test/123",
+            "snapshot_total_count": 69,
+            "snapshot_discrepancies_count": 0,
+            "show_data": true
+        },
+        "interview": null,
+        "integrity_score": "good",
+        "integrity_score_reasons": [],
+        "qtype_scores.o": 27,
+        "user_id": 714591,
+        "report_url": "/recruiter/report/123",
+        "candidate_profile": "/recruiter/profile/123",
+        "consent_over": false
+    }
+]
